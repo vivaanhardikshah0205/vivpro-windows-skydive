@@ -496,5 +496,10 @@ tests/                        run them with pytest
 | **phonemizer** and eSpeak NG (used by Kokoro) | **GPL-3.0-or-later** |
 
 The GPL packages do not limit your own use. **If you want to pass Vivpro on to others**, decide first how to handle them: follow
-the GPL for the whole, or leave them out and use the Windows voice (`voice.tts_engine` = `system`). This project has no licence
-file yet; without one, others have no right to copy it.
+the GPL for the whole, or leave them out and use the Windows voice (`voice.tts_engine` = `system`).
+
+## License
+
+Vivpro is not open source. Copyright (c) 2026 Vivaan Hardik Shah. All rights reserved. See [LICENSE.md](LICENSE.md) for
+the terms: personal, non-commercial use is permitted, while copying, redistribution, modification, sublicensing, and resale
+require prior written permission.
