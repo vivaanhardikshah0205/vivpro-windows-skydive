@@ -38,6 +38,10 @@ or Microsoft.
 |---|---|---|
 | Open apps, move windows, and get answers with voice commands. | Follow Vivpro's cursor and see visual pointers over real controls. | Actions that need approval ask first; stop Vivpro instantly whenever you choose. |
 
+| ✋ **Hand cursor** | 🎨 **Draws and plays** | 🧠 **Remembers** |
+|---|---|---|
+| Move, click, drag, and scroll with your hand in front of the camera. A built-in lesson shows you how. | Say "draw a house" and watch it draw in Paint, or let it play the dino game. | Keeps the conversation going, remembers what you tell it, and sets timers and reminders. |
+
 ## Quick start
 
 > **Requirements:** Windows 10 or 11 (64-bit), Python 3.12 (64-bit), an AVX2 processor, about 8 GB of memory, 4 GB of free
@@ -76,6 +80,8 @@ If Vivpro's program files are already unpacked, run setup from that folder:
 Vivpro, open Notepad and type hello.
 Vivpro, show me where to click to save.
 Vivpro, make the bar cyan with 70% opacity.
+Vivpro, turn on the hand cursor.
+Vivpro, draw a cat, a dog and a tree.
 ```
 
 The first setup includes the model downloads. Setup can be started again at any time. It skips what is done and resumes broken
@@ -109,14 +115,18 @@ downloads.
 The waveform moves while you speak, the bar shows what it heard, and the border glows while it acts. There is no field to type
 into.
 
-**Talking to it.** Say "Vivpro" first, then what you want: "Vivpro, open Notepad". There is no button to press.
+**Talking to it.** Say "Vivpro" once: "Vivpro, open Notepad". Then just keep talking, without the name, until you say "stop".
+There is no button to press.
 
-- *What it reacts to.* Only sentences with its name. You can also say just "Vivpro", wait for its answer, and then ask.
-  Everything else is ignored, except "stop". If you want clear requests to count without the name too, switch off
+- *What it reacts to.* Its name wakes it up. From then on every sentence counts, until you say "stop" or "goodbye".
+  Before that everything is ignored, except "stop". If you want clear requests to count without the name too, switch off
   "Only when I say Vivpro" in Settings, Voice.
 - *While it works* you can go on: the next request waits its turn. "No, ..." or "actually ..." replaces what it is doing, and
   "stop" ends everything.
-- *When it is not sure.* If no program has the name it heard, it asks "Did you mean Calculator?", and you say "Vivpro, yes".
+- *Many things at once.* "Open Notepad and type hello, then draw a house, then set a timer for five minutes." It does them one
+  after the other.
+- *Again.* "Do that again" repeats the last request.
+- *When it is not sure.* If no program has the name it heard, it asks "Did you mean Calculator?", and you say "yes".
 - *Answers* are spoken. You can interrupt them by speaking. "Be quiet" ends an answer, "mute yourself" switches the
   voice off, and "speak again" switches it on.
 - *Microphone off:* click the microphone in the bar, press the voice shortcut, or say "stop listening". If you want it on only
@@ -142,12 +152,50 @@ few words about what it does. When it clicks, your mouse pointer goes there too,
 | how do I change the font in Word | local | Shows the way on the screen |
 | clear screen | local | Removes the drawings |
 | make the bar cyan with 70% opacity | local | Changes the bar at once |
+| draw a cat, a dog and a tree | local | Opens Paint and draws them |
+| play the dino game | local | Opens the game in its own Chrome window and plays it |
+| turn on the hand cursor | local | Starts the camera and the lesson |
+| set a timer for five minutes | local | Tells you when the time is up |
+| remind me in ten minutes to call home | local | Reminds you aloud |
+| remember that my exam is on Monday | local | Keeps it for later |
+| what do you remember | local | Tells you |
+| open Instagram | local | Opens the website |
+| open Bluetooth settings | local | Opens that page of the Windows settings |
+| zoom in | local | Presses the right keys |
 | think about how to organise my week | cloud | Plans, writes, explains |
 | write code for a snake game | cloud | Writes it |
 
 **Teach mode.** Ask "show me where to click to…" or "how do I…?". Vivpro draws rings, arrows, boxes and labels over the real
 controls. The drawing never catches your mouse. In a walkthrough the next step appears after you click. A click, the clear
 shortcut or "clear screen" removes it.
+
+**Hand cursor.** Say "turn on the hand cursor", or right-click the bar and choose "Hand cursor on". The camera follows your hand,
+and your hand moves the pointer over the whole screen. The first time, a lesson in seven steps shows every gesture with a live
+picture. Say "show me the hand cursor tutorial" to see it again.
+
+| Your hand | What happens |
+|---|---|
+| Move the open hand | The pointer moves |
+| Thumb touches index finger | Left click; twice quickly for a double click |
+| Thumb and index finger stay together and move | Drag |
+| Thumb touches middle finger | Right click |
+| Two fingers up like a V, then higher | Scroll up |
+| Two fingers up like a V, then lower | Scroll down |
+| Fist | Break: the pointer stays where it is |
+
+You can use your hand and your voice together: click into a text with your hand, then say "type hello everyone".
+
+**Drawing.** "Draw a big house." Vivpro opens Paint and draws line by line. It knows 37 drawings: shapes, a heart, a star, a
+smiley, a house, a tree, a flower, a car, a boat, a rocket, a cat, a dog, a butterfly, mountains, the Indian flag and more. With your
+own cloud key it sketches other things too.
+
+**The dino game.** "Play the dino game." Vivpro opens Chrome's dinosaur game, watches the ground and jumps over the cactuses by
+itself until you say "stop".
+
+**Memory.** Vivpro keeps the conversation in mind. "Remember that…" keeps a fact for good, "what do you remember" reads them out,
+and "forget everything" removes them.
+
+**Indian English.** Vivpro puts typical mishearings right, such as "open no touch" for "open Notepad".
 
 **Look.** Colours, transparency, glow, size and position follow your words or the Appearance page.
 
@@ -263,6 +311,7 @@ Measured on a laptop with an Intel Core Ultra 7 258V, 32 GB of memory and no NVI
 | [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF), Q4_K_M | Commands, better | 1117 MB | Apache-2.0 | standard, full |
 | [faster-whisper tiny.en](https://huggingface.co/Systran/faster-whisper-tiny.en) | Speech to text | 78 MB | MIT | all |
 | [Silero VAD](https://github.com/snakers4/silero-vad) | Hears when you speak | 2 MB | MIT | all |
+| [MediaPipe hand landmarks](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) | Finds your hand | 8 MB | Apache-2.0 | all |
 | [Piper lessac](https://huggingface.co/rhasspy/piper-voices) | Voice | 63 MB | MIT, see its model card for the recordings | all |
 | [Kokoro-82M](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0) | More natural voice | 354 MB | Apache-2.0 | full |
 | [Florence-2-base](https://huggingface.co/onnx-community/Florence-2-base) | Reads pictures | 411 MB (GPU), 550 MB (CPU) | MIT | standard, full |
@@ -297,7 +346,7 @@ Open Settings, API. Choose a provider, paste a key and press Test. The provider 
 encrypted by Windows for your user account, so copied files are useless on another account or computer. It does not protect you
 from programs that already run under your account.
 
-**What is sent:** your request, the recent conversation, your custom instructions, and the title of the window with the names of
+**What is sent:** your request, the recent conversation, what you asked it to remember, your custom instructions, and the title of the window with the names of
 its controls. What stands *in* the fields is not sent. Switch the window part off with `api.share_screen_context`. Pictures of
 the window are sent only if you switch on `api.send_screenshots`.
 
@@ -308,6 +357,8 @@ the window are sent only if you switch on `api.send_screenshots`.
 - The microphone is open from the start until you switch it off; the bar shows which. Speech becomes text on your computer.
   Sound stays in memory and is dropped after that. With a cloud key, only what counts as a request can go to the provider,
   never other talk in the room.
+- The camera is on only while the hand cursor is on. Its pictures stay in memory on your computer and are never saved or sent.
+- What you ask Vivpro to remember is in `config\memory.json` on your computer.
 - `logs\vivpro.log` holds times and errors, not what you said. `logs\audit.jsonl` holds each safety question with its answer;
   switch it off with `safety.audit_log`.
 - Vivpro's windows do not appear in screenshots or screen sharing. Change that with `ui.exclude_from_capture`.
@@ -361,14 +412,14 @@ Everything is in the Settings window and is stored in `config\settings.json`. `c
 | `safety.audit_log` | `true` | Keep `logs\audit.jsonl` |
 | `voice.enabled` | `true` | Voice on or off |
 | `voice.mode` | `hands_free` | `hands_free` listens all the time, `push` after a click |
-| `voice.only_by_name` | `true` | React only to sentences with the name "Vivpro" |
+| `voice.only_by_name` | `true` | Wake up with the name "Vivpro", then listen until "stop" |
 | `voice.stt_model` | `tiny.en` | Speech model |
 | `voice.vad_threshold` | `0.5` | How clear speech must be |
 | `voice.end_silence_ms` | `600` | Pause that ends a sentence |
 | `voice.max_utterance_s` | `20` | Longest sentence |
 | `voice.partials` | `true` | Show words while you speak |
 | `voice.fast_window` | `true` | Shorter processing for short sentences |
-| `voice.hotwords` | `Vivpro, Notepad, YouTube, WhatsApp, Chrome, Gmail, Excel, Calculator, cricket, GitHub, cyan` | Names the recognition should expect |
+| `voice.hotwords` | `Vivpro, Notepad, YouTube, WhatsApp, Chrome, Gmail, Excel, Calculator, Paint, cricket, GitHub, cyan` | Names the recognition should expect |
 | `voice.input_device` | empty | Microphone |
 | `voice.output_device` | empty | Speaker |
 | `voice.tts_engine` | `piper` | `piper`, `kokoro`, `system` or `off` |
@@ -378,6 +429,9 @@ Everything is in the Settings window and is stored in `config\settings.json`. `c
 | `voice.speak_replies` | `true` | Answer spoken requests aloud |
 | `voice.barge_in` | `true` | Stop speaking when you start to |
 | `voice.voice_confirm` | `true` | Accept a spoken yes or no |
+| `hand.enabled` | `false` | The hand cursor; off when Vivpro starts |
+| `hand.camera` | `0` | Which camera, 0 is the first |
+| `hand.tutorial_done` | `false` | `false` shows the lesson when the hand cursor is switched on |
 | `vision.enabled` | `true` | Picture model on or off |
 | `vision.model` | `florence2-base` | Picture model |
 | `vision.provider` | `auto` | `auto`, `directml` or `cpu` |
@@ -471,6 +525,9 @@ core/
   vision_model.py             Florence-2
   os_controller.py            mouse and keyboard, three speeds
   input_monitor.py            notices your hand and stops
+  skills.py                   drawing, dino game, timers, memory
+  drawings.py                 the built-in drawings
+  hand_control.py             the hand cursor
   safety_guard.py             asks before risky actions
   shell_risk.py               judges command lines
   system_tools.py             programs, files, windows, commands
@@ -501,6 +558,7 @@ ui/
   settings_widgets.py         its controls
   onboarding.py               the first-run setup
   tray.py                     the tray icon
+  hand_window.py              camera picture and lesson
   hotkeys.py                  global shortcuts
   backdrop.py                 the glass effect
   style.py                    colours, icons, animation
@@ -521,6 +579,7 @@ scripts/
 | Package | Licence |
 |---|---|
 | PySide6 / Qt 6 | LGPL-3.0, GPL or commercial |
+| mediapipe, opencv-contrib-python | Apache-2.0 |
 | llama-cpp-python, onnxruntime-directml, faster-whisper, CTranslate2, kokoro-onnx, comtypes, mss, sounddevice, RapidFuzz | MIT |
 | anthropic, openai, google-genai | Apache-2.0 |
 | cryptography | Apache-2.0 or BSD-3-Clause |

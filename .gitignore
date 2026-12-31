@@ -50,3 +50,4 @@ htmlcov/
 Thumbs.db
 desktop.ini
 .DS_Store
+config/memory.json
