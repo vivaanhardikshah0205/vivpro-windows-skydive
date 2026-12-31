@@ -13,7 +13,7 @@
   <a href="#quick-start">Get started</a> ·
   <a href="#using-it">Explore features</a> ·
   <a href="#privacy">Privacy</a> ·
-  <a href="#for-developers">For developers</a>
+  <a href="#project-layout">Project layout</a>
 </p>
 
 <p align="center">
@@ -47,7 +47,9 @@ Download **`Vivpro-Setup.bat`** and double-click it. It installs Python 3.12 if 
 unpacks Vivpro into `%USERPROFILE%\Vivpro`, downloads the packages and the AI models, tests everything, puts an icon on the
 desktop and starts Vivpro. Windows may warn about a file from the internet: choose "More info", then "Run anyway".
 
-### From the source folder
+### From an extracted Vivpro folder
+
+If Vivpro's program files are already unpacked, run setup from that folder:
 
 1. Double-click **`setup.bat`**. It builds a private Python environment, installs the packages, checks the processor and the
    graphics chip, downloads the models (1.7 GB), writes the default settings and tests everything.
@@ -410,36 +412,21 @@ Everything is in the Settings window and is stored in `config\settings.json`. `c
 **Remove Vivpro.** Close it, then delete its folder, `%USERPROFILE%\.vivpro` and the desktop shortcut. It writes nothing to the
 registry and installs no service.
 
-## For developers
+## Project layout
 
-```powershell
-python -m pip install --no-deps -r requirements-dev.txt
-python -m pytest -m "not desktop and not models and not slow"
-```
-
-| Marker | These tests |
-|---|---|
-| `desktop` | Open test windows and move the real mouse. They wait until nobody uses the computer. |
-| `models` | Need the downloaded models. |
-| `audio` | Open the microphone for less than a second. |
-| `slow` | Take longer, such as a real start and end of the program. |
-
-`tests/test_e2e.py` runs whole stories: the real program gets a sentence, and a test window reports what really happened in it.
-The microphone test plays synthetic voices into the real speech recognition. `tests/test_safety_tricks.py` holds safety
-test cases for identifying ways around safety questions. Add yours there.
-
-Modules talk through events (`core/events.py`) and shared types (`core/contracts.py`). `core/` never imports the user interface.
+The GitHub repository keeps installation simple with a single-file bundle: `Vivpro-Setup.bat` contains the application
+package. Setup unpacks the runtime files into the Vivpro folder on your PC. The tree below shows the contents of that
+installed folder.
 
 <details>
-<summary><strong>Browse the project layout</strong></summary>
+<summary><strong>Browse the installed application structure</strong></summary>
 
 ```text
-Vivpro-Setup.bat              the whole program in one file, for a new computer
+README.md                     the user guide
 setup.bat                     sets everything up
 Vivpro.bat                    starts Vivpro without a console window
 run_vivpro.py                 entry point and command line
 requirements.txt              the packages, pinned
-requirements-dev.txt          what the tests need in addition
 config/
   settings.example.json       the default settings
 core/
@@ -509,7 +496,6 @@ scripts/
   benchmark.py                measures speed on this computer
   make_shortcut.py            the desktop shortcut
   make_installer.py           packs everything into Vivpro-Setup.bat
-tests/                        run them with pytest
 ```
 
 </details>
