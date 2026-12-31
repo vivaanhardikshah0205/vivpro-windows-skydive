@@ -42,10 +42,18 @@ or Microsoft.
 |---|---|---|
 | Move, click, drag, and scroll with your hand in front of the camera. A built-in lesson shows you how. | Say "draw a house" and watch it draw in Paint, or let it play the dino game. | Keeps the conversation going, remembers what you tell it, and sets timers and reminders. |
 
+| 🎧 **Listens carefully** | 🗂️ **Knows your tabs** | 💡 **What can I say?** |
+|---|---|---|
+| A second, better speech model checks what you said, so accents and quiet voices come through. It knows its own voice from yours. | Close, open, and switch browser tabs by number or by name, in English or simple Hinglish. | A friendly window full of ideas. Say one of the sentences or just click it. |
+
+<p align="center">
+  <img src="assets/what-can-i-say.png" alt="The window What can I say, with sentences to say or click" width="80%">
+</p>
+
 ## Quick start
 
-> **Requirements:** Windows 10 or 11 (64-bit), Python 3.12 (64-bit), an AVX2 processor, about 8 GB of memory, 4 GB of free
-> disk space (5 GB with all models), and a microphone.
+> **Requirements:** Windows 10 or 11 (64-bit), Python 3.12 (64-bit), an AVX2 processor, about 8 GB of memory, 5 GB of free
+> disk space (6 GB with all models), and a microphone.
 
 Vivpro is built for Windows 10 and Windows 11.
 
@@ -93,8 +101,8 @@ downloads.
 | Command | What it does |
 |---|---|
 | `setup.bat minimal` | Smallest set of models (0.6 GB): commands and voice, no picture model |
-| `setup.bat standard` | The default (1.7 GB): better local model, voice, picture model |
-| `setup.bat full` | Everything (2.9 GB): both local models, natural Kokoro voice, both picture models |
+| `setup.bat standard` | The default (2.2 GB): better local model, voice, picture model |
+| `setup.bat full` | Everything (3.4 GB): both local models, natural Kokoro voice, both picture models |
 | `setup.bat --no-models` | Skip the downloads |
 | `setup.bat --recreate` | Build the Python environment again |
 | `setup.bat --shortcut` | Put a Vivpro shortcut on the desktop |
