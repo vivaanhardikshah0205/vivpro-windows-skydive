@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+  <title id="title">Hand cursor gestures</title>
+  <desc id="desc">Illustrations of the open hand, pinch, right click, scroll, and fist gestures.</desc>
+  <rect width="1100" height="330" rx="28" fill="#071b38"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(95 28)">
+      <rect width="160" height="210" rx="20" fill="#102b50"/>
+      <g fill="#46d9ef" stroke="#baf7ff" stroke-width="3" stroke-linejoin="round">
+        <path d="M56 133V79q0-12 10-12t10 12v31-53q0-12 10-12t10 12v53-43q0-12 10-12t10 12v45-31q0-12 10-12t10 12v54q0 37-36 37H83q-24 0-33-23l-13-31q-4-10 5-15t14 4Z"/>
+      </g>
+      <text x="80" y="253" fill="#fff" font-size="20" font-weight="700">OPEN HAND</text>
+      <text x="80" y="283" fill="#a9bfd9" font-size="17">Move pointer</text>
+    </g>
+    <g transform="translate(305 28)">
+      <rect width="160" height="210" rx="20" fill="#102b50"/>
+      <path d="M55 139V89q0-12 10-12t10 12v22-49q0-12 10-12t10 12v50-33q0-12 10-12t10 12v40-26q0-12 10-12t10 12v47q0 38-37 38H82q-23 0-32-24l-12-28q-4-11 5-15t12 6Z" fill="#46d9ef" stroke="#baf7ff" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="93" cy="96" r="12" fill="none" stroke="#fff" stroke-width="3"/>
+      <text x="80" y="253" fill="#fff" font-size="20" font-weight="700">THUMB + INDEX</text>
+      <text x="80" y="283" fill="#a9bfd9" font-size="17">Left click / drag</text>
+    </g>
+    <g transform="translate(515 28)">
+      <rect width="160" height="210" rx="20" fill="#102b50"/>
+      <path d="M57 139V89q0-12 10-12t10 12v22-49q0-12 10-12t10 12v50-33q0-12 10-12t10 12v40-26q0-12 10-12t10 12v47q0 38-37 38H82q-23 0-32-24l-12-28q-4-11 5-15t12 6Z" fill="#46d9ef" stroke="#baf7ff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M84 91 61 67" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <text x="80" y="253" fill="#fff" font-size="20" font-weight="700">THUMB + MIDDLE</text>
+      <text x="80" y="283" fill="#a9bfd9" font-size="17">Right click</text>
+    </g>
+    <g transform="translate(725 28)">
+      <rect width="160" height="210" rx="20" fill="#102b50"/>
+      <path d="M50 145V86q0-12 10-12t10 12v42-64q0-12 10-12t10 12v64-52q0-12 10-12t10 12v52-41q0-12 10-12t10 12v60q0 34-34 34H78q-23 0-28-26Z" fill="#46d9ef" stroke="#baf7ff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M110 35v-15m0 0-7 8m7-8 7 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="253" fill="#fff" font-size="20" font-weight="700">V SIGN</text>
+      <text x="80" y="283" fill="#a9bfd9" font-size="17">Scroll up / down</text>
+    </g>
+    <g transform="translate(935 28)">
+      <rect width="160" height="210" rx="20" fill="#102b50"/>
+      <path d="M47 117q0-14 13-14h7V78q0-10 10-10 9 0 9 10v23-31q0-10 10-10t10 10v31-25q0-10 10-10t10 10v25-17q0-10 10-10t10 10v39q0 43-42 43H82q-35 0-35-39Z" fill="#46d9ef" stroke="#baf7ff" stroke-width="3" stroke-linejoin="round"/>
+      <text x="80" y="253" fill="#fff" font-size="20" font-weight="700">FIST</text>
+      <text x="80" y="283" fill="#a9bfd9" font-size="17">Pause pointer</text>
+    </g>
+  </g>
+</svg>

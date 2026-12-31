@@ -118,6 +118,10 @@ into.
 **Talking to it.** Say "Vivpro" once: "Vivpro, open Notepad". Then just keep talking, without the name, until you say "stop".
 There is no button to press.
 
+<p align="center">
+  <img src="assets/talking.svg" alt="Say Vivpro once, then just talk until you say stop" width="90%">
+</p>
+
 - *What it reacts to.* Its name wakes it up. From then on every sentence counts, until you say "stop" or "goodbye".
   Before that everything is ignored, except "stop". If you want clear requests to count without the name too, switch off
   "Only when I say Vivpro" in Settings, Voice.
@@ -169,9 +173,13 @@ few words about what it does. When it clicks, your mouse pointer goes there too,
 controls. The drawing never catches your mouse. In a walkthrough the next step appears after you click. A click, the clear
 shortcut or "clear screen" removes it.
 
-**Hand cursor.** Say "turn on the hand cursor", or right-click the bar and choose "Hand cursor on". The camera follows your hand,
-and your hand moves the pointer over the whole screen. The first time, a lesson in seven steps shows every gesture with a live
+**Hand cursor.** Say "turn on the hand cursor", or right-click the bar and choose "Hand cursor on". The camera follows your left or
+right hand, and your hand moves the pointer over the whole screen. The first time, a lesson in seven steps shows every gesture with a live
 picture. Say "show me the hand cursor tutorial" to see it again.
+
+<p align="center">
+  <img src="assets/hand-cursor.svg" alt="The hand signs: move, left click, right click, drag, scroll, break" width="90%">
+</p>
 
 | Your hand | What happens |
 |---|---|
@@ -183,11 +191,19 @@ picture. Say "show me the hand cursor tutorial" to see it again.
 | Two fingers up like a V, then lower | Scroll down |
 | Fist | Break: the pointer stays where it is |
 
+<p align="center">
+  <img src="assets/hand-lesson.svg" alt="The lesson of the hand cursor" width="90%">
+</p>
+
 You can use your hand and your voice together: click into a text with your hand, then say "type hello everyone".
 
 **Drawing.** "Draw a big house." Vivpro opens Paint and draws line by line. It knows 37 drawings: shapes, a heart, a star, a
 smiley, a house, a tree, a flower, a car, a boat, a rocket, a cat, a dog, a butterfly, mountains, the Indian flag and more. With your
 own cloud key it sketches other things too.
+
+<p align="center">
+  <img src="assets/drawings.svg" alt="Drawings that Vivpro makes in Paint" width="90%">
+</p>
 
 **The dino game.** "Play the dino game." Vivpro opens Chrome's dinosaur game, watches the ground and jumps over the cactuses by
 itself until you say "stop".

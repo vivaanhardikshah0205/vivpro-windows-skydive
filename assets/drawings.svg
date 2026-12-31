@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" role="img" aria-labelledby="title desc">
+  <title id="title">Examples of Vivpro drawings</title>
+  <desc id="desc">A house, tree, cat, and flower drawn with colorful lines on a Paint-like canvas.</desc>
+  <rect width="1100" height="340" rx="28" fill="#071b38"/>
+  <rect x="30" y="28" width="1040" height="284" rx="18" fill="#fffdf8"/>
+  <rect x="30" y="28" width="1040" height="44" rx="18" fill="#eaf0f6"/>
+  <path d="M30 54h1040v18H30z" fill="#eaf0f6"/>
+  <circle cx="55" cy="50" r="7" fill="#fa637c"/><circle cx="78" cy="50" r="7" fill="#ffca58"/><circle cx="101" cy="50" r="7" fill="#45c98b"/>
+  <text x="550" y="57" fill="#4a6078" font-family="Segoe UI,Arial,sans-serif" font-size="16" text-anchor="middle">Vivpro draws line by line in Paint</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="m95 183 94-77 95 77v91H95Z" stroke="#2588d8"/><path d="M165 274v-59h52v59M108 188h160" stroke="#f08b35"/>
+    <path d="M376 253q58-18 97 0M423 251V163" stroke="#8b5a36"/><path d="M422 167q-49-27-48-67 42-10 58 31 16-41 61-32 1 45-59 70Z" stroke="#39a96b"/>
+    <path d="m661 166 4-50 38 29 41-28 1 51q26 16 24 48-3 42-57 43-54-1-57-43-2-29 26-50Z" stroke="#6957d5"/>
+    <path d="M664 194q15-13 30 0m26 0q15-13 30 0m-48 24q10 10 21 0" stroke="#293b54" stroke-width="5"/>
+    <path d="M908 240v-48m0 0q-49-11-40-49 36-4 40 33 8-46 48-37 4 38-42 53" stroke="#31a883"/>
+    <path d="M908 191q-38-38-51-3 10 29 51 3m0 0q37-38 50-3-10 29-50 3m0 0q-30 20-5 46 20 1 5-46m0 0q30 20 5 46-20 1-5-46" stroke="#ed6796"/>
+    <circle cx="908" cy="191" r="8" fill="#ffbe3d" stroke="#ffbe3d"/>
+  </g>
+  <g fill="#59718b" font-family="Segoe UI,Arial,sans-serif" font-size="17" text-anchor="middle">
+    <text x="190" y="296">HOUSE</text><text x="424" y="296">TREE</text><text x="708" y="296">CAT</text><text x="908" y="296">FLOWER</text>
+  </g>
+</svg>
