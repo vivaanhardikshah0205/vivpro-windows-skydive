@@ -17,10 +17,14 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Windows 10 and 11 — requirements"></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12 — requirements"></a>
-  <a href="#cloud-models-bring-your-own-key"><img src="https://img.shields.io/badge/AI-Local%20%2B%20optional%20cloud-5B6EE1" alt="Local AI and optional cloud models"></a>
-  <a href="#license"><img src="https://img.shields.io/badge/License-All%20rights%20reserved-495569" alt="All rights reserved — license"></a>
+  <a href="#install-from-powershell-or-windows-terminal"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11 — jump to install"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12 — requirements"></a>
+  <a href="#cloud-models-bring-your-own-key"><img src="https://img.shields.io/badge/AI-Local%20%2B%20Cloud-6957D5?style=for-the-badge" alt="Local and optional cloud AI"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/License-View%20terms-263B5A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View license terms"></a>
+</p>
+
+<p align="center">
+  <a href="#install-from-powershell-or-windows-terminal"><img src="https://img.shields.io/badge/%E2%96%B6%20GET%20VIVPRO-ONE--COMMAND%20INSTALL-00B8D9?style=for-the-badge&labelColor=073B75" alt="Get Vivpro — jump to one-command install"></a>
 </p>
 
 Vivpro listens from a small floating bar and turns everyday language into desktop actions. Ask it to open a program, click or
