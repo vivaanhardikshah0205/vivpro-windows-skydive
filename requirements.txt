@@ -1,0 +1,104 @@
+# Vivpro's packages: a complete, pinned list for Python 3.12 on 64-bit Windows.
+#
+# Install it with:   pip install --no-deps -r requirements.txt      (setup.bat does this)
+#
+# Why --no-deps: faster-whisper, kokoro-onnx and piper-tts ask for "onnxruntime". Vivpro uses
+# "onnxruntime-directml" instead. It has the same import name and adds DirectML, and the two must
+# not be installed side by side. This list is complete, so nothing else has to be looked up.
+# For the same reason "pip check" reports onnxruntime as missing. That is expected.
+
+# Windows and widgets
+PySide6_Essentials==6.12.1
+shiboken6==6.12.1
+
+# Local language model. This one is a direct link to the official build with AVX2 and Vulkan:
+# PyPI has only the source, which needs a compiler, and the plain CPU build of this version uses
+# AVX-512 and crashes on processors without it. scripts/install_llama.py checks the file's
+# SHA-256 and proves that the build runs on this computer.
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38-vulkan/llama_cpp_python-0.3.38-py3-none-win_amd64.whl
+diskcache==5.6.4
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+
+# Screen reading (Windows UI Automation), mouse and keyboard, screen capture
+comtypes==1.5.1
+pynput==1.8.2
+six==1.17.0
+mss==10.2.0
+pillow==13.0.0
+RapidFuzz==4.0.1
+
+# Picture model and voice activity (ONNX with DirectML)
+onnxruntime-directml==1.24.4
+flatbuffers==26.12.11
+protobuf==7.37.1
+sympy==1.14.0
+mpmath==1.3.0
+numpy==2.5.5
+
+# Speech to text
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+tokenizers==0.23.3
+av==19.1.0
+huggingface_hub==2.8.0
+hf-xet==1.8.2
+filelock==4.7.0
+fsspec==2026.9.0
+click==8.5.1
+tqdm==4.70.2
+PyYAML==6.0.5
+
+# Text to speech and sound devices
+piper-tts==1.9.2
+pathvalidate==3.3.1
+kokoro-onnx==0.7.0
+espeakng-loader==0.2.4
+phonemizer==3.6.0
+attrs==26.1.0
+dlinfo==2.0.0
+joblib==1.6.0
+cloudpickle==3.1.3
+sounddevice==0.5.6
+
+# Cloud models (used only with your own key)
+anthropic==2.25.0
+openai==3.76.1
+google-genai==3.12.0
+google-auth==2.63.7
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+requests==2.34.2
+charset-normalizer==3.5.3
+urllib3==2.8.1
+tenacity==9.1.4
+websockets==17.4
+distro==1.9.0
+docstring_parser==0.18.0
+jiter==0.21.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+annotated-types==0.8.0
+typing-inspection==0.4.5
+opentelemetry-api==1.46.2
+httpx2==2.18.2
+httpcore2==2.18.2
+truststore==0.10.5
+
+# Key storage, processes, downloads
+cryptography==51.0.1
+cffi==2.1.1
+pycparser==3.12
+psutil==7.2.2
+httpx==0.29.0
+httpcore==1.0.9
+h11==0.16.0
+anyio==4.16.0
+sniffio==1.3.1
+idna==3.22
+certifi==2026.11.20
+
+# Needed by several of the above
+packaging==26.4
+typing_extensions==4.16.0
+colorama==0.4.6

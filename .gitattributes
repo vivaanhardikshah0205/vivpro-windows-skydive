@@ -1,0 +1,2 @@
+# Batch files need Windows line ends, exactly as they are
+*.bat -text
