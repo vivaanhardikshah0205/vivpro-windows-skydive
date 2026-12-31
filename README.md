@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/AI-Local%20%2B%20optional%20cloud-5B6EE1" alt="Local AI with optional cloud models">
-  <img src="https://img.shields.io/badge/License-All%20rights%20reserved-495569" alt="All rights reserved">
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Windows 10 and 11 — requirements"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12 — requirements"></a>
+  <a href="#cloud-models-bring-your-own-key"><img src="https://img.shields.io/badge/AI-Local%20%2B%20optional%20cloud-5B6EE1" alt="Local AI and optional cloud models"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/License-All%20rights%20reserved-495569" alt="All rights reserved — license"></a>
 </p>
 
 Vivpro listens from a small floating bar and turns everyday language into desktop actions. Ask it to open a program, click or
@@ -40,6 +40,18 @@ or Microsoft.
 > disk space (5 GB with all models), and a microphone.
 
 Vivpro is built for Windows 10 and Windows 11.
+
+### Install from PowerShell or Windows Terminal
+
+Paste this into PowerShell or a PowerShell tab in Windows Terminal. It downloads the installer from this repository and runs
+it:
+
+```powershell
+$downloadUrl = 'https://raw.githubusercontent.com/vivaanhardikshah0205/vivpro-windows-skydive/main/Vivpro-Setup.bat'
+$installer = Join-Path $env:TEMP 'Vivpro-Setup.bat'
+Invoke-WebRequest -Uri $downloadUrl -OutFile $installer -ErrorAction Stop
+& $installer
+```
 
 ### One-file setup
 
