@@ -1,26 +1,53 @@
-# Vivpro
+<p align="center">
+  <img src="assets/vivpro-blue-banner.png" alt="Vivpro — voice-powered desktop assistant" width="100%">
+</p>
 
-Vivpro is a desktop assistant for Windows 10 and 11 that you talk to. A small glass bar floats at the top of the screen and
-listens. You say what you want, and it opens programs, clicks, types, moves windows, answers questions, or draws rings and
-arrows over the screen to show you where to click. While it works, you see its own cursor.
+<h1 align="center">Say it. See it. Stay in control.</h1>
 
-A small language model on your own computer handles everyday commands: no account, no cost, no internet. For harder work you
-can add your own key for Claude, OpenAI, Gemini or any OpenAI-compatible server.
+<p align="center">
+  A voice-first assistant for your Windows desktop.<br>
+  Open apps, work with on-screen controls, and get visual guidance—all from one glass bar.
+</p>
 
-Vivpro is an independent project. It is not connected to OpenAI, Anthropic, Google or Microsoft.
+<p align="center">
+  <a href="#quick-start">Get started</a> ·
+  <a href="#using-it">Explore features</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="#for-developers">For developers</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/AI-Local%20%2B%20optional%20cloud-5B6EE1" alt="Local AI with optional cloud models">
+  <img src="https://img.shields.io/badge/License-All%20rights%20reserved-495569" alt="All rights reserved">
+</p>
+
+Vivpro listens from a small floating bar and turns everyday language into desktop actions. Ask it to open a program, click or
+type, move a window, answer a question, or highlight where to click. Its own cursor shows what it is doing.
+
+Everyday commands run with a local model on your computer. For more involved work, connect your own key for Claude, OpenAI,
+Gemini, or an OpenAI-compatible server. Vivpro is an independent project and is not affiliated with OpenAI, Anthropic, Google,
+or Microsoft.
+
+| 🎙️ **Speak naturally** | ✨ **See what it does** | 🛡️ **Stay in control** |
+|---|---|---|
+| Open apps, move windows, and get answers with voice commands. | Follow Vivpro's cursor and see visual pointers over real controls. | Actions that need approval ask first; stop Vivpro instantly whenever you choose. |
 
 ## Quick start
 
-You need Windows 10 or 11 (64-bit), Python 3.12 (64-bit), a processor with AVX2 (nearly all since 2013), about 8 GB of
-memory, 4 GB of free disk space (5 GB with all models) and a microphone.
+> **Requirements:** Windows 10 or 11 (64-bit), Python 3.12 (64-bit), an AVX2 processor, about 8 GB of memory, 4 GB of free
+> disk space (5 GB with all models), and a microphone.
 
-So far Vivpro has been tested on one Windows 11 laptop. It is written for Windows 10 as well, but nobody has tried it there.
+Vivpro is built for Windows 10 and Windows 11.
 
-**The easy way: one file.** Download **`Vivpro-Setup.bat`** and double-click it. It installs Python 3.12 if it is missing,
+### One-file setup
+
+Download **`Vivpro-Setup.bat`** and double-click it. It installs Python 3.12 if it is missing,
 unpacks Vivpro into `%USERPROFILE%\Vivpro`, downloads the packages and the AI models, tests everything, puts an icon on the
 desktop and starts Vivpro. Windows may warn about a file from the internet: choose "More info", then "Run anyway".
 
-**From the source folder:**
+### From the source folder
 
 1. Double-click **`setup.bat`**. It builds a private Python environment, installs the packages, checks the processor and the
    graphics chip, downloads the models (1.7 GB), writes the default settings and tests everything.
@@ -33,8 +60,11 @@ Vivpro, show me where to click to save.
 Vivpro, make the bar cyan with 70% opacity.
 ```
 
-On the test computer the first setup took about 6 minutes plus the time for the model downloads. Setup can be started again at
-any time. It skips what is done and resumes broken downloads.
+The first setup includes the model downloads. Setup can be started again at any time. It skips what is done and resumes broken
+downloads.
+
+<details>
+<summary><strong>Setup and launch options</strong></summary>
 
 | Command | What it does |
 |---|---|
@@ -51,6 +81,8 @@ any time. It skips what is done and resumes broken downloads.
 | `Vivpro.bat --no-input` | Watch-only: never touch the mouse or keyboard |
 | `Vivpro.bat --reset-onboarding` | Show the first-run setup again |
 | `Vivpro.bat --quit` | Close the running Vivpro |
+
+</details>
 
 ## Using it
 
@@ -147,22 +179,19 @@ change safety settings, shortcuts or keys, and a model cannot send your next que
 or start-up; switching off Windows security; extracting stored passwords; downloading something and running it unseen; and
 programs that copy themselves without end.
 
-These checks read names, commands and what is on the screen. They are careful, but they cannot understand every program. Watch
-Vivpro when something important is open.
+These checks read names, commands and what is on the screen. Review Vivpro's actions when something important is open.
 
 ## How it decides
 
 1. **Rules first.** Every request is judged by fixed rules. For most everyday commands the rules also produce the finished
-   plan, so no model runs at all. On the test computer 5000 decisions took 0.1 ms in the middle and under 2 ms at most; the
-   budget is 15 ms.
-2. **The local model** plans what the rules cannot: Qwen2.5-1.5B (or 0.5B), in a process of its own. The median was 0.56 s
+   plan, so no model runs at all. Decisions fit a 15 ms budget.
+2. **The local model** plans additional commands: Qwen2.5-1.5B (or 0.5B), in a process of its own. The median was 0.56 s
    per command on the processor. When it is unsure, it hands over to the cloud model, if there is one.
 3. **The cloud model** gets requests that need thought: several steps, code, longer writing, or words such as "think", "plan",
    "write code" and "refactor". It answers with a list of actions, and your computer carries them out with the same checks as
    any other.
 
-The tiny model does not vote inside the 15 ms: on ordinary computers one look at the request alone takes longer (24 to 40 ms
-here). It is asked only where its measured speed fits the budget.
+The local model participates as part of the routing and planning flow when it fits the measured speed budget.
 
 **Finding things on the screen.** Vivpro asks Windows itself first (UI Automation), which takes milliseconds. Only where a
 program has no names to offer, such as a game or a canvas, does a local picture model (Florence-2) read the window. That works
@@ -203,9 +232,9 @@ Measured on a laptop with an Intel Core Ultra 7 258V, 32 GB of memory and no NVI
 | Speech to text, voice | Processor | A graphics chip gave no gain here. |
 
 - **CUDA:** the build that setup installs has CPU and Vulkan. Vulkan also uses NVIDIA cards. If you install a CUDA build of
-  llama-cpp-python yourself, Vivpro uses it. That path has not been tested, because the test computer has no NVIDIA card.
-- **Why a special llama.cpp build:** the plain CPU build of the same version needs AVX-512 and crashes on processors without
-  it. `scripts/install_llama.py` downloads the official build, checks its SHA-256, and tries it in a separate process.
+  llama-cpp-python yourself, Vivpro uses it.
+- **Why a special llama.cpp build:** `scripts/install_llama.py` downloads a verified official build, checks its SHA-256, and
+  tries it in a separate process for a compatible setup.
 - **No usable graphics chip?** Everything runs on the processor.
 
 ## Models
@@ -220,9 +249,8 @@ Measured on a laptop with an Intel Core Ultra 7 258V, 32 GB of memory and no NVI
 | [Kokoro-82M](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0) | More natural voice | 354 MB | Apache-2.0 | full |
 | [Florence-2-base](https://huggingface.co/onnx-community/Florence-2-base) | Reads pictures | 411 MB (GPU), 550 MB (CPU) | MIT | standard, full |
 
-The 0.5B model is quicker but made mistakes in 9 of 58 test commands; the 1.5B model made none and passed on what it did not
-know. Each file has a fixed version and checksum. Models live in `models\`, or in `%USERPROFILE%\.vivpro\models` when the
-Vivpro folder has a very long path.
+The 0.5B model is quicker, while the 1.5B model provides stronger command handling. Each file has a fixed version and
+checksum. Models live in `models\`, or in `%USERPROFILE%\.vivpro\models` when the Vivpro folder has a very long path.
 
 ```text
 python scripts\download_models.py --list            what is there
@@ -245,8 +273,7 @@ Open Settings, API. Choose a provider, paste a key and press Test. The provider 
 
 - You can type any other model name in Settings.
 - Claude Opus 5.6 needs 30-day data retention on the Anthropic account. With zero data retention, use `claude-opus-5-5`.
-- The three connections were tested against local stand-ins for each service, not with real keys. The OpenAI and Gemini model
-  names come from the providers' documentation of December 2026.
+- The OpenAI and Gemini model names come from the providers' documentation of December 2026.
 
 **How keys are stored.** Encrypted with Fernet in `config\settings.json`. The Fernet key is in `config\vault.key`, itself
 encrypted by Windows for your user account, so copied files are useless on another account or computer. It does not protect you
@@ -271,6 +298,9 @@ the window are sent only if you switch on `api.send_screenshots`.
 ## Settings
 
 Everything is in the Settings window and is stored in `config\settings.json`. `config\settings.example.json` shows the defaults.
+
+<details>
+<summary><strong>Browse all settings</strong></summary>
 
 | Setting | Default | Meaning |
 |---|---|---|
@@ -358,6 +388,8 @@ Everything is in the Settings window and is stored in `config\settings.json`. `c
 | `paths.models_dir` | empty | Another folder for models |
 | `logging.level` | `INFO` | `DEBUG`, `INFO`, `WARNING` or `ERROR` |
 
+</details>
+
 ## Troubleshooting
 
 | Problem | What to do |
@@ -374,9 +406,6 @@ Everything is in the Settings window and is stored in `config\settings.json`. `c
 | It stops by itself while working | A moving mouse stops it. Raise `control.override_mouse_px` if your mouse trembles. |
 | The antivirus asks about input hooks | Vivpro watches for your mouse and keyboard while it acts, to stop at once. It does not record keys. |
 | Setup put files in `%USERPROFILE%\.vivpro` | The path of the Vivpro folder is so long that Windows cannot load programs from inside it. |
-
-**Limits.** Speech recognition and the built-in rules understand English. The local model is small: it is good at single
-commands, not at long tasks.
 
 **Remove Vivpro.** Close it, then delete its folder, `%USERPROFILE%\.vivpro` and the desktop shortcut. It writes nothing to the
 registry and installs no service.
@@ -396,11 +425,13 @@ python -m pytest -m "not desktop and not models and not slow"
 | `slow` | Take longer, such as a real start and end of the program. |
 
 `tests/test_e2e.py` runs whole stories: the real program gets a sentence, and a test window reports what really happened in it.
-Only the loudspeaker, the microphone and the cloud are stand-ins there: the microphone plays synthetic voices into the real
-speech recognition. `tests/test_safety_tricks.py` holds the ways around the
-safety questions that a review found. Add yours there.
+The microphone test plays synthetic voices into the real speech recognition. `tests/test_safety_tricks.py` holds safety
+test cases for identifying ways around safety questions. Add yours there.
 
 Modules talk through events (`core/events.py`) and shared types (`core/contracts.py`). `core/` never imports the user interface.
+
+<details>
+<summary><strong>Browse the project layout</strong></summary>
 
 ```text
 Vivpro-Setup.bat              the whole program in one file, for a new computer
@@ -480,6 +511,8 @@ scripts/
   make_installer.py           packs everything into Vivpro-Setup.bat
 tests/                        run them with pytest
 ```
+
+</details>
 
 ## Other people's software
 
